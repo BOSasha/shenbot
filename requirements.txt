@@ -1,6 +1,12 @@
-
+twitchio
 discord.py
 aiohttp
 psycopg2-binary
 pymongo
 flask
+twitchio[starlette]
+apscheduler
+telegram
+python-telegram-bot>=20.0
+irc
+requests
